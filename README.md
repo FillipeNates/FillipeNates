@@ -1,21 +1,21 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=180&section=header&text=Fillipe%20Nates&fontSize=44&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=Engenharia%20de%20Software%20%7C%20Backend%20C%23%20e%20Fullstack%20TS&descAlignY=60&descSize=16&descColor=8b949e" width="100%" alt="Banner Fillipe Nates" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=180&section=header&text=Fillipe%20Nates&fontSize=44&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=Engenharia%20de%20Software%20%7C%20Backend%20C%23%20e%20Produtos%20SaaS&descAlignY=60&descSize=16&descColor=8b949e" width="100%" alt="Banner Fillipe Nates" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Construindo+sistemas+web+e+plataformas+SaaS;Aprofundando+em+C%23+e+arquitetura+backend;Transformando+ideias+em+software+de+verdade" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Idealizo+e+entrego+sistemas+web+e+plataformas+SaaS;Backend+em+C%23%2C+arquitetura+e+integracao+de+produtos;Do+conceito+ao+produto+em+producao" alt="Typing SVG" />
 </div>
 
 ---
 
-### `// sobre.cs`
+### `// perfil.cs`
 
 ```csharp
 public sealed class FillipeNates
 {
     public string Localizacao => "Sorocaba, SP - Brasil";
-    public string Formacao => "Engenharia de Software";
-    public string FocoAtual => "Backend com C# & aplicações SaaS com TypeScript";
+    public string Atuacao => "Engenharia de Software | Backend C# & Produtos SaaS";
+    public string Abordagem => "Arquitetura, integração e entrega orientada a produto";
     public string[] Ecossistema => new[]
     {
         "C#", "TypeScript", "React", "Next.js", "Supabase", "PostgreSQL"
@@ -29,7 +29,7 @@ public sealed class FillipeNates
 
 [![Tecnologias e Ecossistema](https://skillicons.dev/icons?i=cs,ts,react,nextjs,vite,nodejs,tailwind,mui,postgres,prisma,supabase,electron,git,github&theme=dark)](https://skillicons.dev)
 
-<sub><i>Foco atual de estudo em Backend com C#; demais tecnologias presentes nos projetos web e SaaS que idealizo e integro.</i></sub>
+<sub><i>Tecnologias utilizadas na arquitetura, integração e evolução dos sistemas e plataformas que desenvolvo.</i></sub>
 
 ---
 
@@ -43,7 +43,7 @@ public sealed class FillipeNates
 | **Suporte NOC** | Monitoramento de dispositivos IP por condomínio | TypeScript · Monorepo |
 | **Morada** | Aplicação web moderna com suporte a PWA | React · Vite · Tailwind · Vitest |
 
-> *Os repositórios acima são privados no momento; em breve, versões demonstrativas e mini-projetos públicos serão adicionados aqui.*
+> *Os repositórios acima são privados no momento; versões demonstrativas e projetos públicos serão adicionados em breve.*
 
 ---
 
