@@ -27,7 +27,7 @@ public sealed class FillipeNates
 
 ### Tecnologias & Ecossistema
 
-[![Tecnologias e Ecossistema](https://skillicons.dev/icons?i=cs,ts,react,nextjs,vite,nodejs,tailwind,mui,postgres,prisma,supabase,electron,git,github&theme=dark)](https://skillicons.dev)
+[![Tecnologias e Ecossistema](https://skillicons.dev/icons?i=cs,ts,react,nextjs,vite,nodejs,tailwind,mui,postgres,prisma,supabase,git,github&theme=dark)](https://skillicons.dev)
 
 <sub><i>Tecnologias utilizadas na arquitetura, integração e evolução dos sistemas e plataformas que desenvolvo.</i></sub>
 
@@ -37,11 +37,9 @@ public sealed class FillipeNates
 
 | Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
-| **KoreHub** | Plataforma-mãe de gerenciamento e acesso a Sub-SaaS internos | Next.js · Electron · Supabase |
 | **Fluxo Business** | Vitrine digital e painel de gestão de pedidos e produtos | React · Vite · MUI · Supabase |
 | **Fluxo Finance** | Gestão financeira com dashboards, gráficos e validações | Next.js · Prisma · Tailwind |
 | **Suporte NOC** | Monitoramento de dispositivos IP por condomínio | TypeScript · Monorepo |
-| **Morada** | Aplicação web moderna com suporte a PWA | React · Vite · Tailwind · Vitest |
 
 > *Os repositórios acima são privados no momento; versões demonstrativas e projetos públicos serão adicionados em breve.*
 
