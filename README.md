@@ -27,7 +27,7 @@ public sealed class FillipeNates
 
 ### Tecnologias & Ecossistema
 
-[![Tecnologias e Ecossistema](https://skillicons.dev/icons?i=cs,dotnet,ts,react,nextjs,vite,nodejs,tailwind,mui,postgres,prisma,supabase,git,github&theme=dark)](https://skillicons.dev)
+[![Tecnologias e Ecossistema](https://skillicons.dev/icons?i=cs,dotnet,ts,react,nextjs,vite,nodejs,tailwind,mui,postgres,prisma,supabase,git,github&perline=7&theme=dark)](https://skillicons.dev)
 
 <sub><i>Tecnologias utilizadas na arquitetura, integração e evolução dos sistemas e plataformas que desenvolvo.</i></sub>
 
