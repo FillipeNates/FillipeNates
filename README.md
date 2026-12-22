@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=180&section=header&text=Fillipe%20Nates&fontSize=44&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=Engenharia%20de%20Software%20%7C%20Backend%20C%23%20e%20Produtos%20SaaS&descAlignY=60&descSize=16&descColor=8b949e" width="100%" alt="Banner Fillipe Nates" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=180&section=header&text=Fillipe%20Nates&fontSize=44&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=Engenheiro%20de%20Software%20%7C%20Backend%20C%23%20e%20Produtos%20SaaS&descAlignY=60&descSize=16&descColor=8b949e" width="100%" alt="Banner Fillipe Nates" />
 </div>
 
 <div align="center">
@@ -14,7 +14,7 @@
 public sealed class FillipeNates
 {
     public string Localizacao => "Sorocaba, SP - Brasil";
-    public string Atuacao => "Engenharia de Software | Backend C# & Produtos SaaS";
+    public string Atuacao => "Engenheiro de Software | Backend C# & Produtos SaaS";
     public string Abordagem => "Arquitetura, integração e entrega orientada a produto";
     public string[] Ecossistema => new[]
     {
