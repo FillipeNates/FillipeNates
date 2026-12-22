@@ -16,7 +16,7 @@ public sealed class FillipeNates
     public string Localizacao => "Sorocaba, SP - Brasil";
     public string Formacao => "Engenharia de Software";
     public string FocoAtual => "Backend com C# & aplicações SaaS com TypeScript";
-    public string[] StackPrincipal => new[]
+    public string[] Ecossistema => new[]
     {
         "C#", "TypeScript", "React", "Next.js", "Supabase", "PostgreSQL"
     };
@@ -25,30 +25,11 @@ public sealed class FillipeNates
 
 ---
 
-### Stack & Ferramentas
+### Tecnologias & Ecossistema
 
-**Backend & Banco de Dados**
+[![Tecnologias e Ecossistema](https://skillicons.dev/icons?i=cs,ts,react,nextjs,vite,nodejs,tailwind,mui,postgres,prisma,supabase,electron,git,github&theme=dark)](https://skillicons.dev)
 
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-
-**Frontend & Interfaces**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white)
-
-**Ferramentas & Fluxo**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+<sub><i>Foco atual de estudo em Backend com C#; demais tecnologias presentes nos projetos web e SaaS que idealizo e integro.</i></sub>
 
 ---
 
